@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#5b1725">
+<title>A Little Christmas Surprise for Millie ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#5b1725;--wine-dark:#35101b;--cream:#fff8ed;--gold:#c49a61;--ink:#4c2930}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}button{font:inherit}section{position:relative;padding:86px 22px}.script{font-family:'Great Vibes',cursive}.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:10px;color:var(--gold);font-weight:700}.center{text-align:center}.section-heading{font-family:'Playfair Display',serif;font-size:clamp(30px,5vw,48px);font-weight:400;text-align:center;color:var(--wine);margin:12px 0}.section-subtitle{text-align:center;max-width:540px;margin:0 auto 38px;color:#987b73;font-size:13px;line-height:1.9}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:20;overflow:hidden}.snowflake{position:absolute;top:-15px;color:white;opacity:.7;animation:snowfall linear infinite;text-shadow:0 0 5px white}@keyframes snowfall{to{transform:translate3d(35px,110vh,0) rotate(360deg)}}
+.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--cream);background:radial-gradient(ellipse at 50% 35%,#8b3d4c 0%,transparent 55%),linear-gradient(145deg,#35101b,#651c2d 55%,#3d101d);padding:70px 22px;overflow:hidden}.hero:before,.hero:after{content:"✧";position:absolute;color:#d8b987;opacity:.5;font-size:40px}.hero:before{top:15%;left:12%}.hero:after{bottom:18%;right:13%}.hero-inner{max-width:700px;position:relative;z-index:1}.hero-top{letter-spacing:5px;text-transform:uppercase;font-size:10px;color:#e5c99f}.hero h1{font-family:'Great Vibes',cursive;font-size:clamp(68px,13vw,112px);font-weight:400;line-height:1.2;margin:22px 0 8px;color:#fff4e7}.hero-description{max-width:430px;margin:18px auto 35px;color:#ead3cb;font-family:'Playfair Display',serif;font-style:italic;font-size:16px;line-height:1.9}.hero-star{color:#d7b37e;font-size:25px;margin:20px 0}
+.ribbon-wrap{display:inline-block;position:relative;margin:18px 0 12px;cursor:pointer;border:0;background:transparent;color:inherit;padding:12px 25px;transition:transform .3s}.ribbon-wrap:hover{transform:translateY(-3px)}.ribbon{position:relative;display:inline-block;padding:15px 35px 13px;background:linear-gradient(110deg,#c69c68,#e3c69a,#b98a56);color:#4a2028;font-family:'Playfair Display',serif;font-size:13px;letter-spacing:1px;box-shadow:0 5px 16px #210b153d}.ribbon:before,.ribbon:after{content:"";position:absolute;top:0;width:25px;height:100%;background:#a97849;z-index:-1}.ribbon:before{left:-15px;clip-path:polygon(0 0,100% 0,100% 100%,0 80%,35% 50%)}.ribbon:after{right:-15px;clip-path:polygon(0 0,100% 0,65% 50%,100% 80%,0 100%)}.ribbon-bow{position:absolute;top:-7px;left:50%;width:42px;height:24px;transform:translateX(-50%);z-index:2}.ribbon-bow:before,.ribbon-bow:after{content:"";position:absolute;width:21px;height:17px;border:2px solid #d8b57f;background:#b98a56;border-radius:80% 20% 80% 20%}.ribbon-bow:before{left:0;transform:rotate(25deg)}.ribbon-bow:after{right:0;transform:rotate(65deg) scaleX(-1)}.ribbon-knot{position:absolute;top:4px;left:50%;transform:translateX(-50%);width:9px;height:9px;border-radius:50%;background:#f0d7ad;z-index:3}.hero-note{font-size:11px;color:#d6bdb4;letter-spacing:1px;margin-top:18px}
+.letter-section{background:radial-gradient(ellipse at 50% 30%,#fffdf6,transparent 70%),#f8efdf}.letter-paper{max-width:660px;margin:35px auto 0;padding:clamp(28px,6vw,58px);background:#fffaf0ed;border:1px solid #e5d3b8;box-shadow:0 15px 45px #56302212;position:relative}.letter-paper:before{content:"♡";position:absolute;top:17px;right:22px;color:#bd8e76;font-size:21px}.letter-content{font-family:'Playfair Display',serif;font-size:15px;line-height:2.15;white-space:pre-line;color:#61434a}.letter-signature{font-family:'Great Vibes',cursive;font-size:35px;color:var(--wine);text-align:right;margin-top:25px}
+.reasons-section{background:#fffaf3}.reasons-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;max-width:980px;margin:40px auto 0}.reason-card{min-height:180px;border:1px solid #ead9c9;background:#fffdf8;padding:25px 20px;text-align:left;cursor:pointer;color:var(--ink);box-shadow:0 5px 16px #5b17250a;transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column;justify-content:space-between}.reason-card:hover{transform:translateY(-5px) rotate(-.5deg);box-shadow:0 12px 25px #5b17251b}.reason-number{color:#b58d70;font-size:10px;letter-spacing:2px}.reason-icon{font-size:20px;color:#bd8c82;margin:10px 0}.reason-title{font-family:'Playfair Display',serif;font-size:16px;line-height:1.6}.reason-hint{font-size:10px;color:#b29488;margin-top:12px}.reason-card.open{background:#f7e9e3;border-color:#d9b7ac}.reason-message{display:none;font-size:13px;line-height:1.9;color:#704a50;margin-top:15px}.reason-card.open .reason-message{display:block}.reason-card.open .reason-hint{display:none}.reasons-footnote{text-align:center;color:#a98a7f;font-family:'Playfair Display',serif;font-style:italic;margin-top:35px;font-size:14px}
+.gallery-section{background:#f5e9dc}.gallery-grid{max-width:1000px;margin:40px auto 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:23px;align-items:center}.polaroid{background:#fffdf8;padding:10px 10px 17px;box-shadow:0 8px 22px #4a20281a;transform:rotate(var(--tilt,0deg));transition:transform .3s;cursor:pointer;border:0}.polaroid:hover{transform:rotate(0) translateY(-6px) scale(1.025)}.polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#eadbd1}.polaroid-caption{font-family:'Great Vibes',cursive;font-size:24px;color:#75404a;text-align:center;padding-top:12px}.photo-lightbox{display:none;position:fixed;inset:0;background:#160a0de8;z-index:100;align-items:center;justify-content:center;padding:25px}.photo-lightbox.show{display:flex}.photo-lightbox img{max-width:min(90vw,650px);max-height:82vh;object-fit:contain;border:10px solid #fffaf0}.lightbox-close{position:absolute;top:20px;right:25px;color:white;background:transparent;border:0;font-size:32px;cursor:pointer}
+.bouquet-section{background:linear-gradient(160deg,#fff9f0,#f4e5dc);text-align:center;overflow:hidden}.bouquet-art{font-size:clamp(65px,12vw,100px);letter-spacing:-13px;margin:30px 0;filter:drop-shadow(0 8px 7px #6b23351c)}.bouquet-note{max-width:470px;margin:auto;font-family:'Playfair Display',serif;font-size:16px;line-height:2;color:#76535a;font-style:italic}
+.final-section{background:radial-gradient(ellipse at 50% 30%,#8a3c4b 0%,transparent 65%),linear-gradient(145deg,#35101b,#5b1725);color:#fff4e9;text-align:center;padding:110px 22px}.final-section .section-heading{color:#fff2e4}.final-message{max-width:570px;margin:25px auto;font-family:'Playfair Display',serif;font-size:16px;line-height:2.1;color:#ead0c8}.final-heart{font-size:30px;color:#e8b5aa;margin:25px}.footer{background:#2e0d17;text-align:center;color:#c7a59b;font-size:11px;letter-spacing:1px;padding:25px 15px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:760px){section{padding:72px 18px}.reasons-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.reason-card{min-height:170px;padding:19px 15px}.reason-title{font-size:14px}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.letter-content{font-size:14px}}
+@media(max-width:380px){.reasons-grid{grid-template-columns:1fr}.hero h1{font-size:68px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div id="snow" aria-hidden="true"></div>
+<header class="hero" id="home"><div class="hero-inner">
+<div class="hero-top">A little something, made with love</div><div class="hero-star">✧ &nbsp; ❄ &nbsp; ✧</div>
+<h1>For Millie</h1>
+<p class="hero-description">Some gifts come wrapped in paper.<br>This one comes wrapped in little thoughts,<br>tiny memories, and a whole lot of warmth.</p>
+<button class="ribbon-wrap" id="openGift" aria-label="Open your Christmas surprise"><span class="ribbon-bow"></span><span class="ribbon-knot"></span><span class="ribbon">Untie your little surprise</span></button>
+<div class="hero-note">a little world, made just for you ♡</div>
+</div></header>
+<section class="letter-section" id="letter"><div class="center reveal"><div class="eyebrow">A letter for you</div><h2 class="section-heading">A few words from my heart</h2><p class="section-subtitle">Because some things deserve to be written down.</p></div>
+<div class="letter-paper reveal"><div class="letter-content">Thank you for coming into my life...
+
+জানিস, তোর অসময়ী বৃষ্টির মতো আমার জীবনে আসাটা হয়তো আমার জীবনের সবচেয়ে সুন্দর unexpected একটা ঘটনা।
+
+আমার এত কথা patiently শোনা, আমাকে বোঝা, আমার ছোট ছোট কথাগুলোকে গুরুত্ব দেওয়া আর আমাকে এতটা ভালোবাসার জন্য সত্যিই আমার কাছে কোনও words নেই।
+
+হয়তো সবসময় ঠিক করে বোঝাতে পারি না, তুই আমার কাছে কতটা special। কিন্তু বিশ্বাস কর, তোর presence আমার কাছে অনেকটা matter করে।
+
+তোকে বলেছিলাম না, তুই আমার কাছে খুব special?
+
+তাই আমার তরফ থেকে এই ছোট্ট একটা প্রচেষ্টা। খুব বড় কিছু নয়, just একটু সময়, অনেকটা ভালোবাসা আর তোকে একটু হাসানোর ইচ্ছে নিয়ে বানানো।
+
+I hope this little surprise makes you happy.
+
+Thank you for being in my life, Millie. ❤️
+
+Merry Christmas! 🎄</div><div class="letter-signature">From Ishuu</div></div></section>
+<section class="reasons-section" id="reasons"><div class="reveal"><div class="eyebrow center">25 little things</div><h2 class="section-heading">25 Little Reasons ♡</h2><p class="section-subtitle">Not a list of perfect things. Just little things that make you, you. Tap each card and take your time.</p></div><div class="reasons-grid" id="reasonsGrid"></div><p class="reasons-footnote reveal">And honestly, 25 isn't nearly enough.</p></section>
+<section class="gallery-section" id="memories"><div class="reveal"><div class="eyebrow center">Little pieces of time</div><h2 class="section-heading">Little Moments,<br>A Thousand Feelings ♡</h2><p class="section-subtitle">A little collection of photographs, because some moments deserve their own tiny place here.</p></div>
+<div class="gallery-grid reveal" id="galleryGrid">
+<button class="polaroid" style="--tilt:-3deg" data-photo="images/photo-1.jpg"><img src="images/photo-1.jpg" alt="Millie, memory 1" loading="lazy"><div class="polaroid-caption">A little moment</div></button>
+<button class="polaroid" style="--tilt:2deg" data-photo="images/photo-2.jpg"><img src="images/photo-2.jpg" alt="Millie, memory 2" loading="lazy"><div class="polaroid-caption">One of my favourites</div></button>
+<button class="polaroid" style="--tilt:1deg" data-photo="images/photo-3.jpg"><img src="images/photo-3.jpg" alt="Millie, memory 3" loading="lazy"><div class="polaroid-caption">A lovely day</div></button>
+<button class="polaroid" style="--tilt:3deg" data-photo="images/photo-4.jpg"><img src="images/photo-4.jpg" alt="Millie, memory 4" loading="lazy"><div class="polaroid-caption">That little smile</div></button>
+<button class="polaroid" style="--tilt:-2deg" data-photo="images/photo-5.jpg"><img src="images/photo-5.jpg" alt="Millie, memory 5" loading="lazy"><div class="polaroid-caption">A moment to keep</div></button>
+<button class="polaroid" style="--tilt:2deg" data-photo="images/photo-6.jpg"><img src="images/photo-6.jpg" alt="Millie, memory 6" loading="lazy"><div class="polaroid-caption">A favourite frame</div></button>
+<button class="polaroid" style="--tilt:-2deg" data-photo="images/photo-7.jpg"><img src="images/photo-7.jpg" alt="Millie, memory 7" loading="lazy"><div class="polaroid-caption">Just because ♡</div></button>
+<button class="polaroid" style="--tilt:3deg" data-photo="images/photo-8.jpg"><img src="images/photo-8.jpg" alt="Millie, memory 8" loading="lazy"><div class="polaroid-caption">One more memory</div></button>
+</div></section>
+<div class="photo-lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photograph preview"><button class="lightbox-close" id="closeLightbox" aria-label="Close photograph">×</button><img src="" alt="A special memory" id="lightboxImage"></div>
+<section class="bouquet-section" id="bouquet"><div class="reveal"><div class="eyebrow">A little something for you</div><h2 class="section-heading">A Bouquet For You</h2><div class="bouquet-art" aria-label="A bouquet of flowers">💐</div><p class="bouquet-note">Since I can't hand you a real bouquet through a screen, here's a little digital one. Imagine every flower carrying a tiny thank-you, a little smile, and a warm Christmas wish.</p></div></section>
+<section class="final-section" id="final"><div class="reveal"><div class="eyebrow">One last little thing</div><h2 class="section-heading">Merry Christmas, Millie</h2><div class="final-heart">♡</div><p class="final-message">I hope this little corner of the internet reminds you that even the smallest things about you are worth appreciating.<br><br>Thank you for all the conversations, the little gestures, the understanding, and the moments that might have seemed ordinary but meant a lot.<br><br>May your Christmas be as lovely as the happiness you bring into the lives around you.</p><div class="script" style="font-size:42px;color:#e5c69e">With love, Ishuu</div><div style="margin-top:25px;color:#d7b38d;font-size:20px">✧ ❄ ♡ ❄ ✧</div></div></section>
+<footer class="footer">MADE WITH A LITTLE EXTRA CARE · CHRISTMAS 2026</footer>
+<script>
+const reasons=[
+["The way you listen","♡","তুই আমার এত কথা patiently শুনিস। Sometimes, just knowing that someone is listening makes an ordinary day feel a little lighter."],
+["Your little gestures","✧","তোর ছোট ছোট gestures-গুলোও আমার চোখ এড়ায় না। হয়তো তোর কাছে সেগুলো খুব সাধারণ, but they mean more than you probably realise."],
+["You make conversations matter","☁","কথা যে সবসময় extraordinary হতে হবে, এমন নয়। তোর সঙ্গে সাধারণ কথাগুলোও somehow special হয়ে যায়."],
+["The way you understand","♡","সবকিছু explain করতে হয় না—কখনও কখনও বোঝার চেষ্টা করাটাই অনেক বড় ব্যাপার। And I appreciate that."],
+["Your presence","✧","তুই থাকলে অনেক সাধারণ মুহূর্তও একটু অন্যরকম লাগে। Not because something extraordinary happened, but simply because you were there."],
+["Your tiny reactions","☼","তোর ছোট ছোট reactions-গুলোও মনে থেকে যায়। Sometimes the tiniest things become the sweetest memories."],
+["You make me feel heard","♡","কোনও কথা মন দিয়ে শোনা আর সেটাকে গুরুত্ব দেওয়া—এই দুটো জিনিস কতটা meaningful, সেটা তোর কাছ থেকেই বুঝেছি."],
+["The little details","✧","তোর সম্পর্কে ছোট ছোট details-গুলোও আমার কাছে matter করে। Maybe because the little things are often the most real ones."],
+["Your kindness","✿","তোর kindness সবসময় বড় কোনও gesture-এ প্রকাশ পায় না। Sometimes it's hidden in the simplest things."],
+["The comfort of talking","☁","তোর সঙ্গে কথা বলার মধ্যে একটা আলাদা comfort আছে। No grand explanation needed; some conversations just feel right."],
+["You make ordinary days special","✧","সব দিন memorable হয় না, কিন্তু কিছু সাধারণ দিনও মনে থেকে যায়। And sometimes, it's because of the person in them."],
+["Your patience","♡","আমার এত কথা, এত random thoughts—সবকিছুর মাঝেও patience রাখার জন্য thank you. I don't take that for granted."],
+["The way you care","✿","তোর care করার ধরনটা হয়তো সবসময় খুব বড় করে প্রকাশ পায় না। But I notice the little things."],
+["Your unexpected moments","☼","কিছু মুহূর্ত একেবারেই plan করা থাকে না। Yet somehow, those unexpected little moments become the ones we remember."],
+["You make me smile","♡","কখনও কোনও ছোট্ট কথা, কখনও একটা random conversation—তুই হয়তো বুঝিসও না, but you've made me smile more than once."],
+["The effort you make","✧","তুই যে সময় দিস, যে effort করিস, সেগুলো আমার কাছে ছোট নয়। I notice, and I appreciate them."],
+["Your way of being you","♡","সবকিছু perfect হওয়ার দরকার নেই। তুই নিজের মতো থাকিস—আর সেই স্বাভাবিক ব্যাপারটার মধ্যেই অনেক সুন্দর কিছু আছে."],
+["The memories we collect","☁","সব স্মৃতি বিশাল কোনও ঘটনার হয় না। Some are made from conversations, little jokes, and moments we didn't know we'd remember."],
+["The smallest things count","✿","তোর বলা একটা ছোট্ট কথা, একটা ছোট্ট gesture—এসবও আমার কাছে meaningful. Because meaning isn't always measured by size."],
+["You make me think","✧","কিছু মানুষ আমাদের অনেক কিছু নতুন করে বুঝতে শেখায়। তোর সঙ্গে পরিচয়ের পর এমন অনেক ছোট উপলব্ধি হয়েছে."],
+["Your warmth","♡","কিছু মানুষের presence-এ একটা warmth থাকে। তোর মধ্যে সেই ব্যাপারটা আছে, and I hope you never underestimate it."],
+["The little things I remember","☼","সব কথা হয়তো হুবহু মনে থাকে না, but certain little moments stay. And those moments matter to me."],
+["You are appreciated","✿","শুধু special occasions-এ নয়—সাধারণ দিনেও তুই appreciated. Even when I don't always find the perfect words to say it."],
+["The happiness in simple moments","♡","তোর সঙ্গে simple মুহূর্তগুলোও অনেক সময় আলাদা করে মনে থাকে। Maybe happiness is often hiding in those little things."],
+["Simply, because it's you","✧","সব কারণকে আলাদা করে explain করা যায় না। কিছু মানুষকে appreciate করার কারণ অনেক ছোট ছোট জিনিসে ছড়িয়ে থাকে. And that's you."]
+];
+const grid=document.getElementById("reasonsGrid");
+reasons.forEach((r,i)=>{const b=document.createElement("button");b.className="reason-card";b.type="button";b.setAttribute("aria-expanded","false");b.innerHTML=`<span class="reason-number">NO. ${String(i+1).padStart(2,"0")} / 25</span><span class="reason-icon">${r[1]}</span><span class="reason-title">${r[0]}</span><span class="reason-hint">tap to unfold ♡</span><span class="reason-message">${r[2]}</span>`;b.addEventListener("click",()=>{const open=b.classList.toggle("open");b.setAttribute("aria-expanded",String(open))});grid.appendChild(b)});
+document.getElementById("openGift").addEventListener("click",()=>document.getElementById("letter").scrollIntoView({behavior:"smooth"}));
+const snow=document.getElementById("snow");for(let i=0;i<35;i++){const f=document.createElement("span");f.className="snowflake";f.textContent=Math.random()>.5?"❄":"·";f.style.left=Math.random()*100+"%";f.style.animationDuration=(7+Math.random()*12)+"s";f.style.animationDelay=(-Math.random()*15)+"s";f.style.fontSize=(8+Math.random()*12)+"px";snow.appendChild(f)}
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+const lightbox=document.getElementById("lightbox"),lightImg=document.getElementById("lightboxImage");
+document.querySelectorAll(".polaroid").forEach(card=>card.addEventListener("click",()=>{const img=card.querySelector("img");if(!img||!img.naturalWidth)return;lightImg.src=img.src;lightbox.classList.add("show")}));
+function closeBox(){lightbox.classList.remove("show");lightImg.src=""}
+document.getElementById("closeLightbox").addEventListener("click",closeBox);lightbox.addEventListener("click",e=>{if(e.target===lightbox)closeBox()});document.addEventListener("keydown",e=>{if(e.key==="Escape")closeBox()});
+</script>
+</body>
+</html>
